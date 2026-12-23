@@ -266,14 +266,6 @@
     "summary": "Keep the GPU visible when an application enables VK_KHR_display on KGSL; there is no display node, so it simply reports no displays"
   },
   {
-    "file": "scripts/apply_a850_draw_params.py",
-    "targets": [
-      "android",
-      "linux"
-    ],
-    "summary": "Base vertex, base instance and draw index on A850 from vertex-shader input registers, as the proprietary driver does (register 0xa00a with VFD_CNTL_6 bit 1, DST_OFF 0, direct draws that read them as one-draw CP_DRAW_INDIRECT_MULTI, multi-draws with opcodes 0x9 / 0xa); the microcode does not write the driver-param constants, so gl_BaseVertex / gl_BaseInstance / gl_DrawID (and the SV_VertexID / SV_InstanceID that DXVK and VKD3D derive from them) were wrong, without the per-draw copies and cache invalidate of the previous indirect-only workaround (by The412Banner)"
-  },
-  {
     "file": "tu/0005-tu-a8xx-a2-alpha-precision.patch",
     "targets": [
       "android",
