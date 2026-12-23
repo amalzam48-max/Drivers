@@ -1,4 +1,11 @@
-[
+[  {
+    "file": "scripts/pipeline_cs_suballoc.py",
+    "targets": [
+      "android",
+      "linux"
+    ],
+    "summary": "Trim unused Turnip pipeline and shader suballocations to reduce KGSL memory use"
+  },
   {
     "file": "scripts/gralloc_ubwc_detect.py",
     "targets": [
